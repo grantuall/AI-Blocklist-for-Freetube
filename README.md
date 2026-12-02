@@ -16,12 +16,13 @@ Fastest option. The list may be slightly out of date; for the latest, see [Updat
 
 1. In FreeTube, go to **Settings → Data → Export Settings**. Save `settings.db` in the same folder as the scripts.
 2. Download `freetube_channels.json` from this repo into the same folder.
-3. Run:
+3. Create a backup of settings.db
+4. Run:
    ```bash
    python update_db.py
    ```
-4. In FreeTube, go to **Settings → Data → Import Settings** and select the updated `settings.db`.
-5. Restart FreeTube.
+5. In FreeTube, go to **Settings → Data → Import Settings** and select the updated `settings.db`.
+6. Restart FreeTube.
 
 **Tip:** Untick **Settings → Distraction Free → Show Added Items** to keep 20k+ blocked channels out of your UI.
 
